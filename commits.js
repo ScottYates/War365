@@ -2253,6 +2253,63 @@ window.WAR365_COMMITS = [
       "Ref: https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
       "Status: attribution disputed; WHO condemned attacks on health facilities and health workers."
     ].join("\n")
+  },
+  {
+    hash: "5cecf6e",
+    date: "2026-11-28",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(drones): Russia downs near-record number of drones",
+    body: [
+      "Russia reported a near-record number of drone interceptions across Ukraine.",
+      "",
+      "- Reported fatalities: at least 10 killed across Ukraine",
+      "- Air-defence throughput: near-record number of drones downed",
+      "- Scope: Ukraine and Russia",
+      "",
+      "Ref: https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
+      "Status: interceptions reached near-record volume; 10+ reported fatalities."
+    ].join("\n")
+  },
+  {
+    hash: "0bab1f7",
+    date: "2026-11-28",
+    author: "junta.mm",
+    authorEmail: "ops@junta.example",
+    subject: "feat(airstrike): Myanmar military strikes hit wedding venue, school and Mrauk-U",
+    body: [
+      "Myanmar's military government expanded its air-strike campaign across three locations.",
+      "",
+      "- Wedding venue: at least 21 killed and 35 injured in Moe Bye village, southern Shan state",
+      "- School: at least 20 civilians killed in In Yon village, Magway region",
+      "- Mrauk-U: more than 10 killed and about 20 injured in a residential area",
+      "- Timing: strikes occurred on Thursday and Saturday",
+      "- Attribution: the NUG reported the In Yon school strike",
+      "- Mrauk-U target: a residential area controlled by the Arakan Army",
+      "- Response: Myanmar's military-led government has not commented",
+      "",
+      "Ref: https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "Status: casualty review pending; no official incident response published."
+    ].join("\n")
+  },
+  {
+    hash: "94e1cfd",
+    date: "2026-11-29",
+    author: "mecca.alliance",
+    authorEmail: "ops@mecca-alliance.example",
+    subject: "feat(yemen): Pakistan deploys troops to Saudi Arabia",
+    body: [
+      "Pakistan deployed troops to Saudi Arabia to strengthen the kingdom's defences amid attacks by Yemen's Houthis.",
+      "",
+      "- Deployment: Pakistani military personnel carrying out duties within Saudi territory",
+      "- Authority: existing defence cooperation arrangements",
+      "- Disclosure: troop numbers, assignments, duration and landing date not published",
+      "- Context: first public Pakistani comment on a military deployment to Saudi Arabia",
+      "- Previous report: 30,000-40,000 troops sent in October",
+      "- Coordination: Pakistan, Turkey and Saudi Arabia activated collective defence arrangements",
+      "Ref: https://www.independent.co.uk/news/world/middle-east/pakistan-saudi-arabia-defence-pact-houthi-attack-b3093393.html",
+      "Status: deployment announced; operational specifications remain undisclosed."
+    ].join("\n")
   }
 ];
 
