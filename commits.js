@@ -2310,6 +2310,62 @@ window.WAR365_COMMITS = [
       "Ref: https://www.independent.co.uk/news/world/middle-east/pakistan-saudi-arabia-defence-pact-houthi-attack-b3093393.html",
       "Status: deployment announced; operational specifications remain undisclosed."
     ].join("\n")
+  },
+  {
+    hash: "42c1af3",
+    date: "2026-11-30",
+    author: "mod.us",
+    authorEmail: "mod.us@mod.us.example",
+    subject: "feat(sahel): UAE-US drone strikes reported in northern Somalia",
+    body: [
+      "US Africa Command and the UAE appear to be coordinating covert drone strikes against Islamic State in Somalia.",
+      "- Campaign location: Puntland, including the al-Miskad mountains near Bosaso",
+      "- UAE strike activity: reported for almost two years, with frequency increasing 12 months ago",
+      "- Recent activity: numerous UAE airstrikes reported in November",
+      "- 10 November strike: Togga Gaaca, 35 km from Bosaso, at about 2pm",
+      "- Civilian casualties: 3, including Abdirahman Gabayre Dirir, 28, and Awil Anjel Mohamed, 25",
+      "- Operational context: UAE and US aircraft operate from Bosaso airport",
+      "- Attribution: no one claimed responsibility; Africom said it did not conduct the 10 November strike",
+      "- Disclosure: UAE did not respond to detailed questions",
+      "Ref: https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+      "Status: civilian-harm review pending; strike attribution unresolved."
+    ].join("\n")
+  },
+  {
+    hash: "c4b17fe",
+    date: "2026-11-30",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(coalition): Netanyahu-Eisenkot talks end without progress",
+    body: [
+      "The proposed unity government remains undeployed after a two-hour meeting between Benjamin Netanyahu and Gadi Eisenkot produced no progress.",
+      "",
+      "- Election result: neither Netanyahu nor Eisenkot's bloc secured the required 61-seat majority in the 120-member Knesset",
+      "- Proposal: Netanyahu offered a power-sharing agreement with the premiership rotating first",
+      "- Next meeting: none planned",
+      "- Deadline: Eisenkot must build a government by Friday or request an extension to December 20",
+      "- Coalition uncertainty: supporters disagree on including Arab-led or ultra-Orthodox parties",
+      "- Open issues: military service for ultra-Orthodox Jews and the investigation into security failures surrounding the Hamas-led October 7, 2023 attacks",
+      "Ref: http://www.africanews.com/2026/11/30/prospect-of-israel-unity-governments-fades-as-eisenkot-netanyahu-talks-end-without-progres/",
+      "Status: unity-government rollout paused; no further meetings are planned."
+    ].join("\n")
+  },
+  {
+    hash: "66d4ed7",
+    date: "2026-11-30",
+    author: "poland.mod",
+    authorEmail: "poland.mod@poland.example",
+    subject: "feat(airspace): Rzeszow airport suspends flights after jets scrambled",
+    body: [
+      "Rzeszow airport suspended flight operations after Poland scrambled jets in response to Russian strikes on Ukrainian territory.",
+      "",
+      "- PANSA status: Polish air force conducting preventive operations",
+      "- Strike location: around 7 km from Dorohusk near the Polish border",
+      "- Response scope: Polish and Nato aircraft have been scrambled in response to military activity near the border",
+      "- Context: local authorities said a Russian missile came down on Polish territory earlier this month",
+      "Ref: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
+      "Status: airport operations suspended pending the border security posture."
+    ].join("\n")
   }
 ];
 
