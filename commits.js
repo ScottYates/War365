@@ -2366,6 +2366,62 @@ window.WAR365_COMMITS = [
       "Ref: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-rubicon-drone-base-strikes-putin-zelensky-b3093659.html",
       "Status: airport operations suspended pending the border security posture."
     ].join("\n")
+  },
+  {
+    hash: "b077718",
+    date: "2026-12-01",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(west-bank): two Palestinian churches set ablaze",
+    body: [
+      "Two Palestinian churches in the occupied West Bank were set on fire, extensively damaging one, witnesses said.",
+      "",
+      "- Incident locations: Melkite Greek Catholic church in Taybeh and Latin Catholic church in Aboud",
+      "- Ignition method reported in Taybeh: petrol bombs and four burning tyres",
+      "- Aboud incident: three masked individuals attempted entry with petrol bombs; a car in the churchyard was set alight",
+      "- Graffiti: Hebrew slogans including \"revenge\" and \"religious war\"",
+      "- Response: IDF sent soldiers to Taybeh and Aboud and is helping police collect evidence",
+      "- Attribution: responsibility for the attacks remains unclear; Israeli security forces are investigating",
+      "Ref: https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+      "Status: investigation active; suspects remain at large."
+    ].join("\n")
+  },
+  {
+    hash: "c38b405",
+    date: "2026-12-01",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(coalition): Eisenkot bloc reaches coalition agreement",
+    body: [
+      "Yashar and Beyachad agreed to sign a coalition agreement, moving Gadi Eisenkot closer to forming a government.",
+      "",
+      "- Coalition partners: Yashar, Beyachad and former prime minister Yair Lapid",
+      "- Deadline: Eisenkot has until Sunday to form a government",
+      "- Extension option: President Isaac Herzog may offer a 14-day extension",
+      "- Commitment: Eisenkot vowed to meet the Sunday deadline",
+      "- Parliamentary position: Eisenkot's forces have secured control with support from Arab-Israeli lawmakers",
+      "- Context: neither Eisenkot's nor Benjamin Netanyahu's bloc won a clear majority in the October elections",
+      "Ref: https://www.euronews.com/2026/12/01/israels-gadi-eisenkot-agrees-coalition-deal-with-key-partners-his-yashar-party-says",
+      "Status: coalition agreement reached; government formation remains pending."
+    ].join("\n")
+  },
+  {
+    hash: "ccf2be1",
+    date: "2026-12-01",
+    author: "idf.il",
+    authorEmail: "ops@idf.example",
+    subject: "feat(barrier): IDF completes Yellow Line in south Gaza",
+    body: [
+      "The IDF completed the Yellow Line barrier in south Gaza and launched strikes after troops came under fire.",
+      "",
+      "- Deployment: Yellow Line completed in south Gaza",
+      "- Original purpose: temporary boundary pending Hamas disarmament and Israeli withdrawal",
+      "- Response: IDF strikes launched after troops came under fire",
+      "- Targeting details: not provided in the source summary",
+      "- Claimed kill: army says Hamas naval commander, who took part in the October 7 onslaught, was killed",
+      "Ref: https://www.timesofisrael.com/idf-completes-yellow-line-barrier-in-south-gaza-strikes-after-troops-come-under-fire/",
+      "Status: barrier installed; strike response active."
+    ].join("\n")
   }
 ];
 
