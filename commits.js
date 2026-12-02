@@ -2422,6 +2422,55 @@ window.WAR365_COMMITS = [
       "Ref: https://www.timesofisrael.com/idf-completes-yellow-line-barrier-in-south-gaza-strikes-after-troops-come-under-fire/",
       "Status: barrier installed; strike response active."
     ].join("\n")
+  },
+  {
+    hash: "792c57f",
+    date: "2026-12-02",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(cyberattack): DTEK Kyiv website defaced with Russian propaganda",
+    body: [
+      "DTEK confirmed a cyberattack on the website of its Kyiv electricity distributor on Wednesday, Dec. 2.",
+      "",
+      "- Attack: the website was replaced with Russian-language propaganda, an image and a link to the attackers' Telegram channel",
+      "- Attribution: Ukraine's Center for Countering Disinformation blamed Russian hackers",
+      "- Availability: the public website was temporarily unavailable while specialists worked to restore access",
+      "- Outage status: no interference with electricity distribution systems was reported",
+      "- Data exposure: no customer data leak was confirmed in the initial statements",
+      "- Workaround: customers were directed to the official chatbot, Kyiv Digital app, YASNO website and YASNO Mobile app",
+      "Ref: https://www.kyivpost.com/post/91862",
+      "Status: website restoration in progress; outage updates available through alternative services."
+    ].join("\n")
+  },
+  {
+    hash: "3cf9abb",
+    date: "2026-12-02",
+    author: "idf.il",
+    authorEmail: "idf.il@war365.example",
+    subject: "feat(west-bank): Israeli forces demolish six unauthorized settler outposts near Ramallah",
+    body: [
+      "Israeli troops dismantled six Jewish settler outposts near Ramallah in a rare large-scale operation.",
+      "",
+      "- Outposts demolished: 6 near Ramallah\n- Settlers arrested: 13\n- Vehicles seized: 6\n- Deployment time: about 4am local time\n- Military rationale: the outposts were a source of violence\n- Verification: Reuters could not independently confirm the demolitions",
+      "Ref: https://www.independent.co.uk/news/world/middle-east/israel-palestine-west-bank-settler-violence-b3095278.html",
+      "Status: enforcement operation completed; targeted outposts could not be independently verified."
+    ].join("\n")
+  },
+  {
+    hash: "5a88b56",
+    date: "2026-12-02",
+    author: "uae.mfa",
+    authorEmail: "ops@uae.example",
+    subject: "feat(diplomacy): UAE withdraws from four-country Sudan peace group",
+    body: [
+      "The UAE withdrew from a four-country group seeking to end Sudan's civil war.",
+      "",
+      "- Customer change: UAE removed from the four-country grouping",
+      "- Mission: group sought an end to Sudan's civil war",
+      "- Scope: Sudan",
+      "Ref: https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
+      "Status: withdrawal completed."
+    ].join("\n")
   }
 ];
 
