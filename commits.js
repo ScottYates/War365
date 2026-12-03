@@ -2471,6 +2471,58 @@ window.WAR365_COMMITS = [
       "Ref: https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5",
       "Status: withdrawal completed."
     ].join("\n")
+  },
+  {
+    hash: "616c738",
+    date: "2026-12-03",
+    author: "mod.saudi",
+    authorEmail: "mod@saudi.example",
+    subject: "feat(exercise): Saudi military exercise kills four senior Syrian officers",
+    body: [
+      "Saudi military exercise reported as the site of four senior Syrian officer deaths.",
+      "- Affected personnel: Syria's navy commander and three other senior officers",
+      "- Location: Saudi Arabia, during a Saudi military exercise",
+      "- Attribution: source says",
+      "- Incident scope: four senior officer fatalities",
+      "Ref: https://news.google.com/rss/articles/CBMixAFBVV95cUxOMUZnLUY4LWVyM0xYMTdXZGkxekpNRUdqUkJfbTVGcE56VWU1UlFEdHpLTExaazE4TFNLd0JkZFNhLVJHYUtJTktLa0pUZy03N2tBTjdKeXdUbzd5QllwVkFCLU5xT3VSZzhkMTFpSk55NWx5RU1WaVhQX3F6RV9IbVNzYjRGMGhhU241a21aLW9hdXRTYXBOTlF2cy1raEJERnduaEhiWG4yWnRUSlJsT1VsNEIxeG9kYlJpdjdfeEdNaVZa?oc=5",
+      "Status: exercise incident reported; official details not provided in the summary."
+    ].join("\n")
+  },
+  {
+    hash: "224cd88",
+    date: "2026-12-03",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(israel): Bennett dumped by faction after blocking Eisenkot government bid",
+    body: [
+      "Coalition formation continued after Bennett was abandoned by his own faction.",
+      "- Leadership change: six other B'Yachad MKs met for coalition talks with Eisenkot",
+      "- Trigger: Bennett had tried to block Eisenkot's bid for government",
+      "- Bennett status: says he is not quitting politics",
+      "Ref: https://www.timesofisrael.com/bennett-dumped-by-his-own-faction-after-upending-eisenkots-bid-for-government/",
+      "Status: B'Yachad MKs advanced coalition talks; Bennett remained in politics."
+    ].join("\n")
+  },
+  {
+    hash: "60a3e95",
+    date: "2026-12-03",
+    author: "mod.us",
+    authorEmail: "mod@us.example",
+    subject: "feat(stabilization): ISF prepares first 500 troops for Gaza deployment",
+    body: [
+      "The US-led International Stabilization Force is preparing to deploy its first troops into Gaza within 60 days.",
+      "",
+      "- Initial capacity: up to 500 troops",
+      "- First deployment: expected in the Rafah sector",
+      "- Mandate: establish security and facilitate Gaza demilitarization",
+      "- Initial priorities: secure positions, establish protected routes, ensure communications and prepare for additional forces",
+      "- Preparations: logistics base established near the Kerem Shalom crossing; temporary base planned in Rafah",
+      "- Training: teams deployed to prepare and validate contributing countries' initial contingents",
+      "- Infrastructure: ISF and IDF aligned on seven critical tasks",
+      "- Demilitarization prep: almost all tunnels and underground infrastructure in the initial sector reported sealed and eliminated",
+      "Ref: https://www.jpost.com/middle-east/article-916994",
+      "Status: deployment pipeline active; operational mission pending."
+    ].join("\n")
   }
 ];
 
