@@ -2523,6 +2523,57 @@ window.WAR365_COMMITS = [
       "Ref: https://www.jpost.com/middle-east/article-916994",
       "Status: deployment pipeline active; operational mission pending."
     ].join("\n")
+  },
+  {
+    hash: "3807265",
+    date: "2026-12-04",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(nuclear): explosives accident kills five at Sarov research centre",
+    body: [
+      "Five people were killed in an explosives accident at a nuclear research facility in Sarov, Russia.",
+      "- Location: Sarov, Nizhny Novgorod region",
+      "- Root cause: investigators cited a self-detonation of a powder charge at a conventional munitions production facility",
+      "- Trigger: accident occurred during planned works",
+      "- Radiation levels: within normal limits",
+      "- Scope: no threat to people, the environment or objects with fissile materials",
+      "- Attribution: VNIIEF said the incident was not related to a drone attack",
+      "- Recovery: fire extinguished, incident area localised and repairs underway",
+      "Ref: https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "Status: accident contained; official statement reports no recurrence expected."
+    ].join("\n")
+  },
+  {
+    hash: "cf14ffc",
+    date: "2026-12-04",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(cyber): Iran-linked hackers steal US inmate data and send jail bomb threats",
+    body: [
+      "Iran-linked hackers stole US inmate data and sent bomb threats to jails.",
+      "- Data exposure: US inmate data",
+      "- Threat channel: bomb threats sent to jails",
+      "- Attribution: Iran-linked hackers",
+      "- Scope: US jails",
+      "Ref: https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDktQjZKQmZEdy1PZWdLaFhaeTUxdDJqY0NsTjJrcnFaVE9VNC1hTHI0Z285LTk1LURHNkY5NzM1eFlFb1dGQlpaZzdTNjM5bF9CZ3hVZXBIeHV3N2ZXbHd2X0NiMVpLeXUxaDZpYTRlbDRQbnQ2V2UwNkdDcWRtTmxIUG9DeGdjOEIxSXMwckQ1MzlFUHVZRjNLbWVZVldjeHhnczdET2FsSHdEa0E?oc=5",
+      "Status: data theft and jail bomb threats reported."
+    ].join("\n")
+  },
+  {
+    hash: "bccea7d",
+    date: "2026-12-04",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(west-bank): 3 settlers detained after Huwara arson and graffiti attack",
+    body: [
+      "Authorities detained 3 settlers hours after an overnight arson and graffiti attack in Huwara.",
+      "- Detention latency: hours",
+      "- Suspects detained: 3",
+      "- Response: described as a rarity amid stepped-up enforcement against settler violence",
+      "- Graffiti payload: 'Happy Hanukkah' and 'Revenge'",
+      "Ref: https://www.timesofisrael.com/3-settlers-detained-hours-after-overnight-arson-and-graffiti-attack-in-west-banks-huwara/",
+      "Status: suspects taken into custody; case details not provided in the summary."
+    ].join("\n")
   }
 ];
 
