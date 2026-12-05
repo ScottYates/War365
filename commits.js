@@ -2574,6 +2574,67 @@ window.WAR365_COMMITS = [
       "Ref: https://www.timesofisrael.com/3-settlers-detained-hours-after-overnight-arson-and-graffiti-attack-in-west-banks-huwara/",
       "Status: suspects taken into custody; case details not provided in the summary."
     ].join("\n")
+  },
+  {
+    hash: "34ad782",
+    date: "2026-12-05",
+    author: "blf",
+    authorEmail: "blf@war365.example",
+    subject: "feat(mining): BLF storms Reko Diq camp",
+    body: [
+      "Armed fighters attacked the Reko Diq copper-gold project in southwestern Pakistan.",
+      "",
+      "- Attack began late Friday in Chagai district",
+      "- About two dozen people, including foreigners, remained hostage after more than 12 hours",
+      "- Security forces said more than 950 people were secured and much of the camp cleared",
+      "- One security force member and four civilians were killed",
+      "- Fourteen people were wounded; three attackers also died",
+      "- The BLF claimed the attack and threatened to kill hostages if the army continued advancing",
+      "- Barrick Mining confirmed the attack and said staff safety was its priority",
+      "Ref: https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+      "Status: security response active; hostage situation unresolved."
+    ].join("\n")
+  },
+  {
+    hash: "a2cc383",
+    date: "2026-12-05",
+    author: "blf.balochistan",
+    authorEmail: "blf.balochistan@war365.example",
+    subject: "feat(balochistan): militants seize foreign workers at Reko Diq mine",
+    body: [
+      "A militant attack on the Reko Diq mining project in Balochistan killed five people and triggered an exchange of fire.",
+      "- Confirmed fatalities: 4 civilians and 1 member of security staff",
+      "- Additional casualties: 14 wounded",
+      "- Hostages: about two dozen workers held by the attackers",
+      "- Foreign workers: at least 2 Australians and at least 2 South Africans reported among the hostages",
+      "- Hostile actors: 3 militants killed during the attack",
+      "- Access: explosives used to destroy the entrance gate before entry",
+      "- Recovery: more than 950 people, including foreign nationals, safely secured by security forces",
+      "Ref: https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "Status: BLF claimed responsibility after local officials initially named the BLA; investigation ongoing."
+    ].join("\n")
+  },
+  {
+    hash: "d5202bf",
+    date: "2026-12-05",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(tunnel): truck fire kills 26 in Fujian expressway incident",
+    body: [
+      "A truck fire in the Jikeng tunnel killed at least 26 people and injured 10.",
+      "",
+      "- Location: Fuding, Fujian province, China",
+      "- Infrastructure: 2.4-kilometre tunnel on the Shenyang-Haikou Expressway",
+      "- Incident time: shortly before midnight on Friday",
+      "- Preliminary cause: truck tyres caught fire before flames spread to plastic cargo",
+      "- Fatalities: mostly among around 40 passengers on a bus following the truck",
+      "- Injuries: 10 taken to hospital, mostly with smoke inhalation",
+      "- Response: blaze extinguished several hours later",
+      "- Recovery: expressway sections near the tunnel remained closed at midday Saturday",
+      "- Investigation: directly overseen by China's State Council",
+      "Ref: https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
+      "Status: emergency response complete; roadway restrictions and investigation remain active."
+    ].join("\n")
   }
 ];
 
