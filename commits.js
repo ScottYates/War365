@@ -2635,6 +2635,63 @@ window.WAR365_COMMITS = [
       "Ref: https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
       "Status: emergency response complete; roadway restrictions and investigation remain active."
     ].join("\n")
+  },
+  {
+    hash: "ccd754b",
+    date: "2026-12-06",
+    author: "idf.il",
+    authorEmail: "idf.il@idf.example",
+    subject: "feat(gaza): Hamas military chief killed in overnight Gaza City strike",
+    body: [
+      "Israel killed Hamas military wing leader Nafez Sabih in an overnight strike on an apartment building in Gaza City.",
+      "",
+      "- Operation: joint IDF and Shin Bet strike",
+      "- Target: head of Hamas's military wing",
+      "- Fatalities: 6 people, according to Gaza's Hamas-run health ministry",
+      "- Injuries: 12 people, according to the health ministry",
+      "- Precision package: precision munitions and aerial surveillance deployed to mitigate harm to civilians",
+      "- Command continuity: Sabih was the fifth commander to lead Hamas's military wing since October 2023",
+      "- Property status: apartment almost completely destroyed",
+      "Ref: https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "Status: IDF says the operation was conducted to remove the threat Sabih posed."
+    ].join("\n")
+  },
+  {
+    hash: "ce1f2fe",
+    date: "2026-12-06",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(mining): Reko Diq fatality count updated after rescue",
+    body: [
+      "Casualty report updated after the hostage rescue operation at Reko Diq in Balochistan.",
+      "",
+      "- Confirmed fatalities: 3 foreign nationals and 5 Pakistanis",
+      "- Foreign victims: 1 Australian and 2 South Africans",
+      "- Wounded: 14 people",
+      "- Hostages: BLF claimed 46; the number remaining was not specified",
+      "- Attackers killed during the rescue: 7",
+      "- Evacuated: more than 1,000 employees",
+      "- Mine operations: all suspended",
+      "Ref: https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "Status: casualty count revised; hostage recovery and security operations continue."
+    ].join("\n")
+  },
+  {
+    hash: "9250d02",
+    date: "2026-12-06",
+    author: "mod.de",
+    authorEmail: "mod@de.example",
+    subject: "feat(arms): Germany set to approve $1bn arms exports to Israel",
+    body: [
+      "Germany is set to approve 1 billion euros ($1.08bn) in arms exports to Israel by the end of 2026.",
+      "- Expected volume: five times higher than the previous year",
+      "- Major delivery: Israel will acquire a Dolphin-class submarine capable of carrying nuclear warheads",
+      "- Other licensed equipment: guns, ammunition, explosive devices, surveillance devices, vehicles, naval vessels and aircraft",
+      "- Export volume: second-highest among Israel's arms suppliers after the US",
+      "- Compliance context: Germany's appeal to dismiss the ICJ case accusing it of complicity in acts of genocide in Gaza is expected to be ruled on in February",
+      "Ref: https://www.middleeasteye.net/news/germany-approve-eu1bn-arms-exports-israel",
+      "Status: approval package expected by year-end; legal review remains pending."
+    ].join("\n")
   }
 ];
 
