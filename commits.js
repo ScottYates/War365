@@ -2692,6 +2692,58 @@ window.WAR365_COMMITS = [
       "Ref: https://www.middleeasteye.net/news/germany-approve-eu1bn-arms-exports-israel",
       "Status: approval package expected by year-end; legal review remains pending."
     ].join("\n")
+  },
+  {
+    hash: "ff32e74",
+    date: "2026-12-07",
+    author: "ops",
+    authorEmail: "ops@war365.example",
+    subject: "feat(coalition): Eisenkot seeks broader support before confidence vote",
+    body: [
+      "Gadi Eisenkot is stepping up efforts to broaden his coalition before a parliamentary confidence vote that could end Benjamin Netanyahu's years as prime minister.",
+      "",
+      "- Government: emergency minority government announced before Sunday's deadline\n- Vote deadline: confidence vote must be held by 14 December\n- Parliamentary base: Change Bloc controls 47 of 120 seats\n- Target support: 19 seats offered by two Arab-led parties\n- Outreach: negotiations continue with ultra-Orthodox and Likud parties\n- Outstanding issue: exemption for ultra-Orthodox men from military conscription\n- Stability objective: President Isaac Herzog urged parties to form a broad government",
+      "Ref: https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "Status: coalition formation remains in progress ahead of the confidence vote."
+    ].join("\n")
+  },
+  {
+    hash: "e0d921d",
+    date: "2026-12-07",
+    author: "transnet",
+    authorEmail: "transnet@transnet.example",
+    subject: "feat(logistics): Transnet begins restoring port operations after cyberattack",
+    body: [
+      "Transnet has begun restoring operations at its Durban container terminals after malware disrupted services at five terminals nationwide.",
+      "",
+      "- Incident: detected on Friday, December 4, after malicious software was found in a container operations system",
+      "- Containment: affected system isolated; force majeure declared on Sunday",
+      "- Recovery: Durban Container Terminal Pier 1 resumed operations; Durban Multipurpose Terminal expected to follow",
+      "- Target: all five affected terminals expected to be fully operational by the end of Monday",
+      "- Backlog: 5 vessels awaiting cargo handling at the two Durban terminals",
+      "- Priority queue: refrigerated containers",
+      "- Business continuity: measures activated to limit customer delays",
+      "- Exception: independently operated Durban Gateway Terminal remained unaffected on a separate operating system",
+      "Ref: http://www.africanews.com/2026/12/07/south-africas-transnet-begins-restoring-port-operations-after-cyberattack/",
+      "Status: phased restoration in progress; vessel backlog remains under active clearance."
+    ].join("\n")
+  },
+  {
+    hash: "d9244dc",
+    date: "2026-12-07",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(cyberattack): LG Energy Solution resumes production after attack",
+    body: [
+      "South Korean battery maker LG Energy Solution has resumed production following a cyberattack.",
+      "",
+      "- Production status: resumed",
+      "- Previous state: production halted following the cyberattack",
+      "- Vendor: LG Energy Solution",
+      "- Region: South Korea",
+      "Ref: https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+      "Status: production services restored; no further incident details provided."
+    ].join("\n")
   }
 ];
 
