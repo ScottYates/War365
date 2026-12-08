@@ -2744,6 +2744,58 @@ window.WAR365_COMMITS = [
       "Ref: https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
       "Status: production services restored; no further incident details provided."
     ].join("\n")
+  },
+  {
+    hash: "5798ed8",
+    date: "2026-12-07",
+    author: "ops",
+    authorEmail: "ops@war365.example",
+    subject: "feat(missile): Britain to supply Ukraine more long-range missiles",
+    body: [
+      "Britain is set to provide Ukraine with additional long-range missiles.",
+      "",
+      "- Announcement: Burnham said Britain will increase Ukraine's long-range missile supply",
+      "- Context: announcement made as Zelenskyy visits",
+      "- Scope: delivery quantity and schedule not specified",
+      "Ref: https://news.google.com/rss/articles/CBMinwFBVV95cUxQRF9HRjIzN283ZDBySW1vQUVVcm9OUUd1SVIyaTNhTGxCR2haQnliQmhBb01OTlpKaXBfN3VTMTlqcENZTF8zS1EwQVNZLUxWYVBlaWJ3V1hBTDJ4LWprVWYxeHBXa2sxM3hQeEhQYXJNNHNUTFVQVEI0ZUNpSWF6U3g2ZWNtdDFhODQtYjAwWVhWSmFPWFVqNklwZHhyazg?oc=5",
+      "Status: supply extension announced; deployment details pending."
+    ].join("\n")
+  },
+  {
+    hash: "1b91a4e",
+    date: "2026-12-08",
+    author: "qatar.mfa",
+    authorEmail: "qatar.mfa@war365.example",
+    subject: "feat(iran): Qatar condemns attack on gas carrier Umm Slal",
+    body: [
+      "Qatar's Ministry of Foreign Affairs has denounced the attack on the Qatari liquefied natural gas tanker Umm Slal and demanded that Iran cease hostile acts against neighbouring countries.",
+      "- Vessel: hit by an unidentified object while transiting the Gulf",
+      "- Damage: tanker sustained damage",
+      "- Casualties: no crew members were injured",
+      "- Qatar response: ministry called the attack a hostile act and violation of international law and the UN Charter",
+      "- Context: attacks on ships in the Strait of Hormuz and around the Gulf have escalated as diplomatic efforts continue",
+      "Ref: https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
+      "Status: maritime security escalation recorded; diplomatic solution remains under discussion."
+    ].join("\n")
+  },
+  {
+    hash: "b454647",
+    date: "2026-12-08",
+    author: "china.ir",
+    authorEmail: "china.ir@china.example",
+    subject: "feat(aerospace): Chinese specialists commission precision-casting equipment in Iran",
+    body: [
+      "Chinese engineers helped install machinery at an Iranian factory operated by US-sanctioned Design and Manufacturing of Aero Engines.",
+      "- Deployment: five specialists traveled from China to install and commission precision-casting equipment in January",
+      "- Operator: Design and Manufacturing of Aero Engines, also known as Turbine Engineering Manufacturing (TEM)",
+      "- Objective: replace manufacturing capacity damaged during a 12-day Israeli and US air campaign in June 2025",
+      "- Compliance context: US Treasury sanctioned TEM in 2022",
+      "- Downstream scope: some TEM engines have powered cruise missiles",
+      "- Verification gap: Reuters could not determine whether the factory survived this year's war or how the new equipment would be used",
+      "- Vendor response: China's foreign ministry said it was unaware of the project",
+      "Ref: https://www.jpost.com/middle-east/iran-news/article-917471",
+      "Status: equipment installation completed; production impact remains undetermined."
+    ].join("\n")
   }
 ];
 
