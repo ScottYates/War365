@@ -2796,6 +2796,58 @@ window.WAR365_COMMITS = [
       "Ref: https://www.jpost.com/middle-east/iran-news/article-917471",
       "Status: equipment installation completed; production impact remains undetermined."
     ].join("\n")
+  },
+  {
+    hash: "ab9ed6e",
+    date: "2026-12-08",
+    author: "mod.uk",
+    authorEmail: "mod.uk@war365.example",
+    subject: "feat(troops): British troops dig defensive trenches on Estonia-Russia border",
+    body: [
+      "British troops are digging trenches along Estonia's border with Russia.",
+      "- Purpose: slow a possible Russian attack in the event of war",
+      "- Location: Estonia's border with Russia",
+      "- Announced by: Estonia's defence minister",
+      "- Deployment: trench construction underway",
+      "Ref: https://news.sky.com/story/uk-troops-dig-trenches-on-estonias-border-to-counter-possible-russian-attacks-13621621",
+      "Status: defensive infrastructure deployment announced; activation pending."
+    ].join("\n")
+  },
+  {
+    hash: "55c95d9",
+    date: "2026-12-09",
+    author: "houthi.media",
+    authorEmail: "ops@houthi.example",
+    subject: "feat(missile): Houthi projectile hits Kingdom Tower in Riyadh",
+    body: [
+      "Yemen's Iran-backed Houthi movement struck the Kingdom Tower in Riyadh, Saudi officials said.",
+      "",
+      "- Impact: the 300m-high skyscraper was damaged on Tuesday night",
+      "- Casualties: at least 13 people injured",
+      "- Defence layer: two ballistic missiles were intercepted and destroyed",
+      "- Attribution gap: unclear whether the building was hit by interception debris or another missile",
+      "- Occupancy: offices, apartments, a shopping mall and a hotel",
+      "Ref: https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+      "Status: damage assessment and repairs initiated."
+    ].join("\n")
+  },
+  {
+    hash: "13bfdd3",
+    date: "2026-12-09",
+    author: "saudi.af",
+    authorEmail: "ops@saudi.example",
+    subject: "feat(airstrike): Saudi-led strike hits power infrastructure in Sanaa",
+    body: [
+      "The al-Hafa electricity substation and nearby homes were hit in Sanaa's al-Sabeen district on 8 December.",
+      "",
+      "- Reported casualties: 11 civilians killed, 51 injured",
+      "- Infrastructure: al-Hafa electricity substation struck",
+      "- Residential damage: at least 10 homes damaged or destroyed",
+      "- Response: civil defence crews continued clearing debris",
+      "- Demographics: a local source told Saba that women and children made up most of those wounded",
+      "Ref: https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-air-strike-kills-11-civilians-sanaa-report",
+      "Status: strike reported by Yemeni Saba news agency; damage clearance ongoing."
+    ].join("\n")
   }
 ];
 
