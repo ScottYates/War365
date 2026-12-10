@@ -2848,6 +2848,59 @@ window.WAR365_COMMITS = [
       "Ref: https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-air-strike-kills-11-civilians-sanaa-report",
       "Status: strike reported by Yemeni Saba news agency; damage clearance ongoing."
     ].join("\n")
+  },
+  {
+    hash: "301ce96",
+    date: "2026-12-09",
+    author: "houthi.media",
+    authorEmail: "ops@houthi.example",
+    subject: "feat(conflict): Houthi rebels strike second skyscraper in Riyadh",
+    body: [
+      "Yemen's Iran-backed Houthi rebels struck a second skyscraper in the Saudi capital.",
+      "- Target: second high-rise structure in Riyadh",
+      "- Actor: Yemen's Iran-backed Houthi rebels",
+      "- Location: Saudi capital, Riyadh",
+      "- Release status: additional strike on a skyscraper in the capital",
+      "Ref: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5",
+      "Status: strike reported by AP News."
+    ].join("\n")
+  },
+  {
+    hash: "fbfe190",
+    date: "2026-12-10",
+    author: "sbu.g",
+    authorEmail: "sbu.g@sbu.example",
+    subject: "feat(west-bank): settler kills Palestinian detainee during military transport",
+    body: [
+      "A 33-year-old Palestinian man was shot dead near the Efrat settlement while being transported in an Israeli military vehicle.",
+      "- Detainee: Rani Yousef Ibrahim Shtat",
+      "- Custody status: in Israeli army custody following his arrest in Beit Ummar",
+      "- Reported location: near Efrat, north of Hebron",
+      "- Police account: Shtat attacked a soldier with an iron bar, fled the vehicle and was shot by an armed Israeli passing by",
+      "- Verification gap: Palestinian media said the circumstances remained unclear, and Middle East Eye could not independently verify them",
+      "- Response: military police opened an investigation, and Beit Ummar businesses closed for a commercial mourning strike",
+      "- Request: Palestinian detainee organisations called for an independent investigation",
+      "Ref: https://www.middleeasteye.net/news/palestinian-man-killed-settler-while-israeli-custody",
+      "Status: investigation active; circumstances disputed."
+    ].join("\n")
+  },
+  {
+    hash: "baabb45",
+    date: "2026-12-10",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(gaza): storms collapse weakened shelters, killing four",
+    body: [
+      "Heavy rain and strong winds collapsed structures sheltering displaced families across Gaza, killing four people, including two Palestinian children.",
+      "- Rimal incident: a wall fell onto a tent sheltering displaced people, killing 14-year-old Uday Mohammad al-Deeb",
+      "- Apartment incident: a ceiling collapsed onto families, killing three people, including an elderly woman",
+      "- Recovery: at least 40 people were rescued from beneath the collapsed structure; other families in the building were evacuated",
+      "- Risk warning: 10 nearby buildings were considered at risk of collapse, while more than 2,000 buildings across Gaza were reported at risk",
+      "- Emergency load: hundreds of distress calls were received as flooding and wind increased damage to previously struck buildings",
+      "- Equipment shortage: rescue equipment was critically limited by the siege and severe weather",
+      "Ref: https://www.middleeasteye.net/news/palestinian-child-elderly-woman-killed-collapsing-structures-gaza-city",
+      "Status: rescue and evacuation operations continued; collapse risk remains elevated."
+    ].join("\n")
   }
 ];
 
