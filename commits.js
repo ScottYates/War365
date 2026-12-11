@@ -2901,6 +2901,63 @@ window.WAR365_COMMITS = [
       "Ref: https://www.middleeasteye.net/news/palestinian-child-elderly-woman-killed-collapsing-structures-gaza-city",
       "Status: rescue and evacuation operations continued; collapse risk remains elevated."
     ].join("\n")
+  },
+  {
+    hash: "bdc3306",
+    date: "2026-12-11",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(conflict): car bomb kills Ukrainian general in central Kyiv",
+    body: [
+      "A targeted car bombing killed Brig Gen Serhi Sirchenko and three other people in central Kyiv during a Russian missile attack.",
+      "",
+      "- Victim: deputy commander of North Operational Command",
+      "- Location: Velyka Zhytomyrska Street, Kyiv",
+      "- Reported fatalities: four",
+      "- Classification: prosecutors described the bombing as a terrorist act resulting in loss of life",
+      "- Collateral damage: surrounding buildings and a nearby cafe were damaged",
+      "- Detection gap: there was no air raid alert, and witnesses initially mistook the explosion for part of a missile strike",
+      "- Investigation owner: Ukraine's SBU security service",
+      "Ref: https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "Status: investigation active; circumstances under review."
+    ].join("\n")
+  },
+  {
+    hash: "56fe550",
+    date: "2026-12-11",
+    author: "houthi.media",
+    authorEmail: "ops@houthi.example",
+    subject: "feat(conflict): Houthi offensive intensifies around besieged Taiz",
+    body: [
+      "Houthi attacks intensified around Taiz, a strategic Yemeni city in the southwest under a growing siege.",
+      "- Reported casualties: 100+ killed in fighting on the outskirts of Taiz",
+      "- Government losses: 31 members of government forces killed",
+      "- Houthi losses: 72 fighters killed, mostly in airstrikes",
+      "- Ground activity: fighting continued on the western and northern outskirts",
+      "- Air support: Saudi-led coalition airstrikes forced the Houthis to retreat from positions they had entered",
+      "- Reinforcements: Houthi sources said fighters continued to arrive after airstrikes",
+      "- Supply constraint: the road linking Taiz with Aden has been cut since the siege tightened in October",
+      "Ref: https://www.newarab.com/news/100-dead-clashes-besieged-yemens-taiz-military-sources",
+      "Status: Taiz remains under siege, with street fighting active on the northern side of the city."
+    ].join("\n")
+  },
+  {
+    hash: "e86f90f",
+    date: "2026-12-11",
+    author: "idf.il",
+    authorEmail: "idf.il@idf.il.example",
+    subject: "feat(leadership): Gadi Eisenkot becomes Israeli prime minister after confidence vote",
+    body: [
+      "Israel completed a leadership transition after parliament approved Gadi Eisenkot's left-to-right coalition.",
+      "- Confidence vote: 58 votes for Eisenkot, 50 for Benjamin Netanyahu",
+      "- Margin supplied by the eight-member Israeli-Arab Raam party",
+      "- Benjamin Netanyahu moved from prime minister to opposition leader",
+      "- Right-wing lawmakers heckled Eisenkot during his inaugural speech",
+      "- Eisenkot promised to heal domestic divisions and restore Israel's international standing",
+      "- First operational call: telephone contact with US President Donald Trump",
+      "Ref: http://www.africanews.com/2026/12/11/gadi-eisenkot-becomes-israels-prime-minister-after-narrow-confidence-vote/",
+      "Status: coalition active; confidence margin held at 8 votes."
+    ].join("\n")
   }
 ];
 
