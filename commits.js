@@ -2958,6 +2958,58 @@ window.WAR365_COMMITS = [
       "Ref: http://www.africanews.com/2026/12/11/gadi-eisenkot-becomes-israels-prime-minister-after-narrow-confidence-vote/",
       "Status: coalition active; confidence margin held at 8 votes."
     ].join("\n")
+  },
+  {
+    hash: "83fa1db",
+    date: "2026-12-12",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(conflict): shooting at Milwaukee mosque kills one",
+    body: [
+      "A targeted attack on the Muslim community disrupted a prayer service at the Islamic Dawah Center in Milwaukee, Wisconsin.",
+      "- Casualties: one person killed and another wounded",
+      "- Suspect: 19-year-old Kaiden Fitterer, fatally shot by an armed individual",
+      "- Timeline: the shooting began at about 13:15 local time on Friday",
+      "- Exposure: the suspect livestreamed the attack on Telegram",
+      "- Firearms: multiple firearms recovered from the scene",
+      "- Classification: police chief Jeffrey Norman called it a targeted attack on the Muslim community",
+      "Ref: https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "Status: incident contained; investigation continues."
+    ].join("\n")
+  },
+  {
+    hash: "7d31f89",
+    date: "2026-12-12",
+    author: "houthi.media",
+    authorEmail: "ops@houthi.example",
+    subject: "feat(yemen): Houthi health ministry reports dozens killed in prison strike",
+    body: [
+      "A strike on a prison in Yemen killed dozens, according to the Houthi Health Ministry.",
+      "",
+      "- Attribution: the Houthis blamed Saudi Arabia for the attack",
+      "- Context: the attack occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital",
+      "",
+      "Ref: https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+      "Status: casualty report issued; responsibility disputed."
+    ].join("\n")
+  },
+  {
+    hash: "3f67a8b",
+    date: "2026-12-12",
+    author: "ops@war365.example",
+    authorEmail: "ops@war365.example",
+    subject: "feat(ceasefire): Christmas and New Year pauses proposed",
+    body: [
+      "Ukraine and Russia signalled support for Trump-backed Christmas and New Year ceasefires after separate calls with the US president.",
+      "- Proposal: ceasefires along the entire line of contact",
+      "- Proposed windows: 31 December to 2 January and 6 to 8 January",
+      "- Additional window under discussion: 24 to 26 December",
+      "- Ukraine: supported the proposal but stopped short of confirming an agreement",
+      "- Prisoner exchange: 3,404 people expected to return home, including 1,702 from each country",
+      "- Ceasefire status: implementation details remained with the negotiating teams",
+      "Ref: https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "Status: proposal acknowledged by both sides; no completed ceasefire confirmed."
+    ].join("\n")
   }
 ];
 
