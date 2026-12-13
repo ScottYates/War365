@@ -3010,6 +3010,55 @@ window.WAR365_COMMITS = [
       "Ref: https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
       "Status: proposal acknowledged by both sides; no completed ceasefire confirmed."
     ].join("\n")
+  },
+  {
+    hash: "598ca0a",
+    date: "2026-12-12",
+    author: "idf.il",
+    authorEmail: "idf.il@war365.example",
+    subject: "feat(airstrike): Israeli strike in Gaza kills mother during delivery",
+    body: [
+      "A Gaza incident ended with a baby delivered alive and in critical condition after an Israeli strike.",
+      "- Strike: reported to have killed the baby's mother",
+      "- Delivery: baby alive",
+      "- Health status: critical condition",
+      "Ref: https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5",
+      "Status: incident reported; baby remains in critical condition."
+    ].join("\n")
+  },
+  {
+    hash: "1721edf",
+    date: "2026-12-13",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(protest): rival rallies fill Tel Aviv streets after leadership transition",
+    body: [
+      "Thousands of Israelis gathered in central Tel Aviv on Saturday night for rival demonstrations following the change of government.",
+      "Right-wing protesters opposed newly elected Prime Minister Gadi Eisenkot and chanted \"death to Arabs.\"",
+      "Former national security minister Itamar Ben Gvir and former education minister Yoav Kisch joined the right-wing demonstration.",
+      "Organizers screened a video message from Benjamin Netanyahu, who cited security reasons for not attending the protest he called.",
+      "A nearby left-wing rally expressed support for the new government.",
+      "Netanyahu called Eisenkot's government the most dangerous in Israeli history.",
+      "A car was destroyed while protesters blocked a highway.",
+      "Ref: https://www.middleeasteye.net/news/death-arabs-thousands-israelis-take-tel-aviv-streets-against-new-government",
+      "Status: parallel rallies completed; domestic split remains active."
+    ].join("\n")
+  },
+  {
+    hash: "6626368",
+    date: "2026-12-13",
+    author: "sbu.g",
+    authorEmail: "sbu.g@sbu.example",
+    subject: "feat(maritime): Ukrainians seize Russian research vessel Professor Molchanov",
+    body: [
+      "Ukraine set a trap at the top of the world and seized a Russian research vessel.",
+      "- Asset seized: Professor Molchanov, a Russian research vessel",
+      "- Operator: Ukrainian forces",
+      "- Stated objective: recoup a small part of the billions Russia has stolen from Ukraine",
+      "- Secondary objective: make a point",
+      "Ref: https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
+      "Status: asset recovered; restitution pending."
+    ].join("\n")
   }
 ];
 
