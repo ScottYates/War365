@@ -3059,6 +3059,60 @@ window.WAR365_COMMITS = [
       "Ref: https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
       "Status: asset recovered; restitution pending."
     ].join("\n")
+  },
+  {
+    hash: "6b5e40a",
+    date: "2026-12-14",
+    author: "somalia.gov",
+    authorEmail: "somalia.gov@mod.example",
+    subject: "feat(aviation): Somali Airlines returns to service after 35 years",
+    body: [
+      "Somalia relaunched its national carrier, ending a 35-year suspension that began with civil war in 1991.",
+      "- Relaunch ceremony: Aden Adulle international airport, Mogadishu",
+      "- Inaugural flight: 164 passengers to Nairobi on Sunday",
+      "- New fleet: 3 aircraft - an Airbus, a Boeing and a Bombardier Dash",
+      "- Airspace control regained by the government in 2023",
+      "- Aviation revenue: $33m in 2025, with $51m expected by 2029",
+      "- Regional expansion: local connections first, followed by routes east and to Europe",
+      "Ref: https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+      "Status: airline returned to service; the wider conflict in Somalia remains active."
+    ].join("\n")
+  },
+  {
+    hash: "ab3114c",
+    date: "2026-12-14",
+    author: "rsf.sudan",
+    authorEmail: "rsf.sudan@rsf.sudan.example",
+    subject: "feat(drone): RSF drones target Khartoum from Ethiopian territory",
+    body: [
+      "Drone traffic reached Khartoum on Monday, according to the Sudanese army.",
+      "- Operator: Rapid Support Forces (RSF), per the army account",
+      "- Launch vector: Ethiopian territory",
+      "- Target: capital city of Khartoum",
+      "- Air defence: reportedly responded to several attack drones at dawn",
+      "- Casualties: civilians injured; counts of drones intercepted and people wounded not disclosed",
+      "- Arkawit: Sudan Doctors Network reported one woman killed and several civilians injured",
+      "- Prior incident: drones damaged residential homes and a UN building on November 22; four civilians killed, the army said",
+      "Ref: http://www.africanews.com/2026/12/14/sudan-army-says-rsf-drone-attack-targeted-khartoum-injured-civilians/",
+      "Status: attacks reported by the army and Sudan Doctors Network; strike details withheld."
+    ].join("\n")
+  },
+  {
+    hash: "67f670e",
+    date: "2026-12-14",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(sponsorship): Aston Martin terminates Ondas partnership",
+    body: [
+      "Aston Martin Aramco Formula One ended its partnership with US-based drone manufacturer Ondas with immediate effect.",
+      "The agreement had been announced as a three-and-ahalf-year marketing partnership.",
+      "Several team employees resigned after being asked to create marketing assets for Ondas.",
+      "Ondas develops unmanned and autonomous systems for national security, defence and public safety.",
+      "The company acquired three Israeli defence technology companies earlier in 2026.",
+      "Ondas branding appeared on cars driven by Fernando Alonso and Lance Stroll at the Las Vegas Grand Prix.",
+      "Ref: https://www.newarab.com/news/aston-martin-ends-sponsorship-drone-maker-linked-israel",
+      "Status: partnership terminated immediately; no further explanation provided."
+    ].join("\n")
   }
 ];
 
