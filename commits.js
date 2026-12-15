@@ -3113,6 +3113,57 @@ window.WAR365_COMMITS = [
       "Ref: https://www.newarab.com/news/aston-martin-ends-sponsorship-drone-maker-linked-israel",
       "Status: partnership terminated immediately; no further explanation provided."
     ].join("\n")
+  },
+  {
+    hash: "63edb70",
+    date: "2026-12-14",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(chemical-weapons): Syria recovers two suspected M4000 chemical bombs",
+    body: [
+      "Syrian authorities reported two more suspected chemical bombs to the OPCW and the UN Security Council.",
+      "- Devices: 2 large M4000 bombs",
+      "- Location: former military site in Syria",
+      "- Initial assessment: may be filled with chemical agents; investigations ongoing",
+      "- Recovery status: recovered and securely stored",
+      "- Precedent: an M4000 bomb was used in the 4 April 2017 Khan Shaykhun attack, which killed more than 100 people",
+      "- Roadmap: OPCW and Syrian authorities plan visits to sites of concern by mid-2027",
+      "Ref: https://news.un.org/feed/view/en/story/2026/12/1169002",
+      "Status: suspected devices recovered; verification pending."
+    ].join("\n")
+  },
+  {
+    hash: "d7f8b91",
+    date: "2026-12-15",
+    author: "mod.in",
+    authorEmail: "mod@in.example",
+    subject: "feat(sahel): French troops return to Chad as military ties resume",
+    body: [
+      "France and Chad resumed military cooperation after relations nosedived in 2024.",
+      "- Deployment: around 50 French soldiers arrived in Ndjamena over the weekend",
+      "- Housing: a military base France handed over to Chad in January 2025",
+      "- Diplomatic track: President Emmanuel Macron hosted Chadian leader Mahamat Idriss Deby Itno for talks in mid-October",
+      "- Air force engagement: three French air force jets visited Chad at the end of October",
+      "Ref: http://www.africanews.com/2026/12/15/french-troops-return-to-chad-as-military-ties-resume/",
+      "Status: military ties restored; longer-term cooperation not yet specified."
+    ].join("\n")
+  },
+  {
+    hash: "0bc8df2",
+    date: "2026-12-15",
+    author: "zelenskyy.o",
+    authorEmail: "zelenskyy.o@zelenskyy.example",
+    subject: "feat(prisoner-swap): Russia and Ukraine schedule largest exchange of the war",
+    body: [
+      "Russia and Ukraine are preparing several stages of prisoner exchanges in Belarus over the next two days.",
+      "- Release volume: around 1,702 prisoners exchanged by each side this week",
+      "- First batch: 501 prisoners per side scheduled for Tuesday",
+      "- Location: Belarus",
+      "- Mediation: US-brokered plans following the latest round of talks",
+      "- Historical throughput: more than 18,000 military personnel and civilians returned since February 2022",
+      "Ref: https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html",
+      "Status: largest prisoner swap of the war is scheduled for deployment."
+    ].join("\n")
   }
 ];
 
