@@ -3164,6 +3164,60 @@ window.WAR365_COMMITS = [
       "Ref: https://www.independent.co.uk/news/world/europe/ukrain-russia-prisoner-swap-belarus-b3102941.html",
       "Status: largest prisoner swap of the war is scheduled for deployment."
     ].join("\n")
+  },
+  {
+    hash: "feca6ff",
+    date: "2026-12-15",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(gaza): Morocco appoints first-ever ambassador to Israel",
+    body: [
+      "Morocco appointed its first-ever ambassador to Israel.",
+      "Deployment: Morocco prepares to deploy troops into Gaza.",
+      "Alliance: Rabat continues to entrench its military and economic alliance with Tel Aviv.",
+      "Public sentiment: the move proceeds amid overwhelming opposition from Moroccan people.",
+      "Ref: https://thecradle.co/articles-id/41605",
+      "Status: diplomatic deployment initiated; troop deployment pending."
+    ].join("\n")
+  },
+  {
+    hash: "ed3ba8d",
+    date: "2026-12-16",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "chore(gaza): six bodies recovered from mass grave at al-Shifa Hospital",
+    body: [
+      "Maintenance work at al-Shifa Hospital surfaced a new burial pit on Saturday.",
+      "",
+      "- Bodies recovered: 6, buried side by side, wrapped in sheets and cloth, clothing still on",
+      "- Condition: fully decomposed, remains reduced to bone",
+      "- Identification rate: 1 of 6, via a name written on the shroud",
+      "- Estimated date: 2023, per forensic testimony, placing burial during the first invasion of the hospital",
+      "- Capacity: morgues were full after the assault on al-Shifa; residents buried the dead on hospital grounds and could not leave",
+      "- Tooling gap: no DNA testing and no sequential medical identification procedures available in the Gaza Strip",
+      "- Protocol: Gaza's Forensic Medicine Department brings families in to examine bodies, belongings and clothing",
+      "",
+      "Ref: https://mondoweiss.net/2026/12/a-new-mass-grave-at-al-shifa-hospital-reopens-the-wounds-of-gazas-missing/",
+      "Status: 5 of 6 remains unidentified; visual identification is only the first step in a procedure set that is not available locally."
+    ].join("\n")
+  },
+  {
+    hash: "aa9f381",
+    date: "2026-12-16",
+    author: "idf.il",
+    authorEmail: "idf.il@idf.example",
+    subject: "feat(riot): Jerusalem protest turns violent at Chords Bridge",
+    body: [
+      "An anti-government protest by approximately 300 right-wing demonstrators at the Chords Bridge turned violent, with roads blocked, officers and civilians assaulted, and objects thrown.",
+      "Three Arab Israeli citizens were targeted, including a driver whose vehicle windows were smashed and a bus driver who required medical treatment.",
+      "- Arrests: at least four protesters detained on suspicion of assaulting officers and a civilian",
+      "- Traffic control: about 20 protesters blocked Begin Road; objects were set on fire",
+      "- Response: police dispersed the crowd with a water cannon and other measures",
+      "- Investigation: a special team in the Zion Division is reviewing footage and witness testimony",
+      "PM Gadi Eisenkot condemned the racist attacks. A separate arrest followed a suspected hotline urging attacks on minorities; detention was extended by three days.",
+      "Ref: https://www.jpost.com/israel-news/article-918347",
+      "Status: four protesters and one hotline suspect in custody; inquiry ongoing."
+    ].join("\n")
   }
 ];
 
