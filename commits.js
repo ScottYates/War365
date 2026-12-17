@@ -3218,6 +3218,58 @@ window.WAR365_COMMITS = [
       "Ref: https://www.jpost.com/israel-news/article-918347",
       "Status: four protesters and one hotline suspect in custody; inquiry ongoing."
     ].join("\n")
+  },
+  {
+    hash: "4403be0",
+    date: "2026-12-16",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(haiti): 30,000+ displaced in Port-au-Prince area",
+    body: [
+      "Port-au-Prince area displacement exceeded 30,000 since 30 November as violence escalated.",
+      "- Displacement throughput: nearly doubled from close to 17,000 on 13 December",
+      "- Anti-gang operation: 297 dead and 150 injured in Carrefour between 2 and 10 December",
+      "- Evacuations: two boats chartered for Miragoane, Leogane and Petit-Goave",
+      "- Service impact: healthcare, education and food access severely disrupted",
+      "- School availability: around 90 per cent closed in Carrefour as of 14 December",
+      "- Affected students: more than 127,000 children and over 4,200 teachers",
+      "Ref: https://news.un.org/feed/view/en/story/2026/12/1169018",
+      "Status: displacement traffic continues while essential services remain degraded."
+    ].join("\n")
+  },
+  {
+    hash: "4ddbe1e",
+    date: "2026-12-16",
+    author: "idf.il",
+    authorEmail: "idf.il@idf.example",
+    subject: "feat(golan): IDF strike on UN position kills four Nepalese peacekeepers",
+    body: [
+      "A UN Disengagement Observer Force position in the Golan was struck by Israel Defence Forces fire.",
+      "- Fatalities: 4 Nepalese peacekeepers killed",
+      "- Injured: 10 other Nepalese peacekeepers wounded",
+      "- Location: demilitarised zone along the Israel-Syria border",
+      "- Status: Israel acknowledged the strike was unintentional and pledged an investigation",
+      "- Deployment note: two peacekeepers died while being transported to hospital",
+      "Ref: https://news.un.org/feed/view/en/story/2026/12/1169017",
+      "Status: investigation initiated; UN reports additional details will follow."
+    ].join("\n")
+  },
+  {
+    hash: "9eb24fc",
+    date: "2026-12-17",
+    author: "idf.il",
+    authorEmail: "idf.il@war365.example",
+    subject: "feat(gaza): attacks continue after ceasefire took effect",
+    body: [
+      "Israel continued attacks in Gaza after the ceasefire came into effect on 11 October 2025.",
+      "- Reported casualties since ceasefire: 1,788 Palestinians killed and 6,480 wounded",
+      "- Hospital intake over the past 24 hours: 2 bodies received and 10 wounded people treated",
+      "- Reported overall death toll since 7 October 2023: 74,908 Palestinians",
+      "- Reported overall injury toll: 176,626 Palestinians wounded",
+      "- Recovery gap: an unknown number of victims remain beneath rubble and cannot be reached by rescue workers",
+      "Ref: https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-74908-israel-continues-attacks-despite-ceasefire",
+      "Status: ceasefire enforcement remains incomplete."
+    ].join("\n")
   }
 ];
 
