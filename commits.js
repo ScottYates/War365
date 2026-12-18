@@ -3270,6 +3270,58 @@ window.WAR365_COMMITS = [
       "Ref: https://www.middleeasteye.net/live-blog/live-blog-update/gaza-death-toll-rises-74908-israel-continues-attacks-despite-ceasefire",
       "Status: ceasefire enforcement remains incomplete."
     ].join("\n")
+  },
+  {
+    hash: "961f07d",
+    date: "2026-12-17",
+    author: "peace-board",
+    authorEmail: "peace-board@war365.example",
+    subject: "feat(gaza): Egypt to train new civilian police force",
+    body: [
+      "Egypt signed an agreement with Donald Trump's Board of Peace and the US-backed National Committee for the Administration of Gaza to train a new civilian police force in Gaza.",
+      "",
+      "- Recruitment: about 2,000 applications received within hours",
+      "- Planned training: about 3,000 Palestinians",
+      "- Initial group: Palestinian recruits trained in Egypt in March",
+      "- Schedule change: a second round planned for October was postponed",
+      "- Deployment date: not specified",
+      "- Objective: establish security arrangements for Gaza's new administration",
+      "",
+      "Ref: https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "Status: agreement signed; implementation date pending."
+    ].join("\n")
+  },
+  {
+    hash: "d7530e3",
+    date: "2026-12-18",
+    author: "ops",
+    authorEmail: "ops@war365.example",
+    subject: "feat(airstrike): Ukraine strikes bridge linking Russia and occupied Crimea",
+    body: [
+      "Ukraine launched overnight strikes on the bridge connecting Russia to occupied Crimea, according to Russian-installed regional head Sergei Aksyonov.",
+      "- Target: double-arched, 12-mile-long bridge carrying trains and road traffic",
+      "- Service impact: train services were temporarily suspended",
+      "- Recovery: Russia's transport ministry said train services had resumed",
+      "- Casualties: no injuries reported",
+      "- Damage assessment: extent of damage remains unclear",
+      "Ref: https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "Status: rail service resumed; bridge damage unconfirmed."
+    ].join("\n")
+  },
+  {
+    hash: "d30e2e4",
+    date: "2026-12-18",
+    author: "idf.il",
+    authorEmail: "idf.il@idf.example",
+    subject: "feat(lebanon): seven-brigade assault drill concludes in occupied south Lebanon",
+    body: [
+      "Israel concluded a first-of-its-kind military drill in occupied south Lebanon.",
+      "Seven brigades rehearsed assaults on fortified positions.",
+      "- Joint units: air and naval units participated in the drill",
+      "- Objective: prepare the army for another war",
+      "Ref: https://thecradle.co/articles-id-41657",
+      "Status: rehearsal complete; readiness build remains in progress."
+    ].join("\n")
   }
 ];
 
