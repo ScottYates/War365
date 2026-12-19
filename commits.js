@@ -3322,6 +3322,44 @@ window.WAR365_COMMITS = [
       "Ref: https://thecradle.co/articles-id-41657",
       "Status: rehearsal complete; readiness build remains in progress."
     ].join("\n")
+  },
+  {
+    hash: "cd0e138",
+    date: "2026-12-19",
+    author: "mod.us",
+    authorEmail: "ops@mod.example",
+    subject: "feat(arms): nearly $7 billion Israel sales package cleared without Congress",
+    body: [
+      "The State Department notified Congress of 13 proposed arms deals for four countries, including weapons for Israel.",
+      "",
+      "- Total notified value: $7.75 billion; Israel sales described as nearly $7 billion",
+      "- Approval path: congressional approval bypassed",
+      "- Heavy bomb package: $2.8 billion, 40,000 bombs at around 900 kg each",
+      "- Bunker-busters: 20,000 warheads included",
+      "- Boeing order: $3.2 billion in guided munitions for Israeli fighter jets",
+      "- Additional package: interceptor missiles for Israeli air defence systems",
+      "- Senator Jeanne Shaheen called the delivery of \"tens of thousands of pounds of offensive bombs\" premature",
+      "Ref: https://www.euronews.com/2026/12/19/trump-administration-advances-nearly-7-billion-in-arms-sales-to-israel",
+      "Status: sale approved; congressional review bypassed."
+    ].join("\n")
+  },
+  {
+    hash: "8530034",
+    date: "2026-12-19",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(lithuania): smuggling balloons strike Ryanair passenger plane",
+    body: [
+      "Two cigarette-smuggling balloons struck a Ryanair passenger aircraft at Kaunas Airport in Lithuania.",
+      "The incident occurred at around 2:10 a.m. on Saturday, Dec. 19.",
+      "Cargo delivered: approximately 3,000 packets of contraband cigarettes.",
+      "Damage: none.",
+      "Flight impact: none.",
+      "Response: airport security was immediately strengthened and officers inspected the cargo.",
+      "Repeated incursions from neighboring Belarus have prompted temporary airport closures and border restrictions.",
+      "Ref: https://www.kyivpost.com/post/93457",
+      "Status: aircraft operational; recurring balloon incursions remain unresolved."
+    ].join("\n")
   }
 ];
 
