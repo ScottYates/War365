@@ -3360,6 +3360,57 @@ window.WAR365_COMMITS = [
       "Ref: https://www.kyivpost.com/post/93457",
       "Status: aircraft operational; recurring balloon incursions remain unresolved."
     ].join("\n")
+  },
+  {
+    hash: "beb69b9",
+    date: "2026-12-20",
+    author: "houthi.media",
+    authorEmail: "ops@houthi.example",
+    subject: "feat(yemen): Saudi strike reported killed 10 in Sanaa",
+    body: [
+      "A Saudi strike hit a gas station north of Sanaa on Saturday, according to Houthi authorities.",
+      "- Casualty report: 10 people killed and 33 injured",
+      "- Attribution: Saudi Arabia; the Saudi-led coalition did not report strikes on Sanaa",
+      "- Coalition response: military action targeted assets at the port of Ras Isa",
+      "- Vessels targeted: three said to be transporting vital supplies to Ras Isa",
+      "- Counter-report: the coalition said the Houthis launched a drone attack on a gas storage facility in Jeddah",
+      "- Containment: authorities were addressing the Jeddah site",
+      "Ref: https://www.euronews.com/2026/12/20/saudi-strikes-kill-10-in-sanaa-yemens-houthis-say",
+      "Status: casualty figures remain a Houthi-reported count; retaliation promised."
+    ].join("\n")
+  },
+  {
+    hash: "7123cc0",
+    date: "2026-12-20",
+    author: "houthi.media",
+    authorEmail: "ops@houthi.example",
+    subject: "feat(yemen): Houthi drone strikes gas company in Jeddah",
+    body: [
+      "Saudi-led coalition reports that a Houthi drone struck a gas company in Jeddah.",
+      "",
+      "- Target: gas company in Jeddah",
+      "- Attributed operator: Houthi drones",
+      "- Reporting source: Reuters",
+      "",
+      "Ref: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5",
+      "Status: strike reported by Saudi-led coalition."
+    ].join("\n")
+  },
+  {
+    hash: "6f608f3",
+    date: "2026-12-20",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(mine): India's deadliest mine blast in decades follows safety warnings",
+    body: [
+      "An explosion at an Indian mine killed more than 40 people this month.",
+      "Many other workers remain missing and are feared dead.",
+      "- Safety warnings: miners told their bosses about dangerous conditions for weeks",
+      "- Incident class: India's deadliest mine explosion in decades",
+      "- Rollback: none available",
+      "Ref: https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
+      "Status: investigation continues; missing-worker count remains unresolved."
+    ].join("\n")
   }
 ];
 
