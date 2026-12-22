@@ -3411,6 +3411,57 @@ window.WAR365_COMMITS = [
       "Ref: https://www.nytimes.com/2026/12/20/world/asia/india-mine-explosion.html",
       "Status: investigation continues; missing-worker count remains unresolved."
     ].join("\n")
+  },
+  {
+    hash: "32a3c0b",
+    date: "2026-12-22",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(conflict): Serbia explosives blast death toll rises to 20",
+    body: [
+      "Event: explosives blast in Serbia.",
+      "Fatalities: 20.",
+      "Attribution: Russia denies involvement.",
+      "Reporting source: Reuters.",
+      "Ref: https://news.google.com/rss/articles/CBMiugFBVV95cUxQTEFJN3dScEZRTVQ4eHU1XzNEMGx1Z1A1TTFwOUxuMUhVR3kyNVBIUzQ4Z3FpWVlHQ1pNakVFUWZfc1NVcDRUaEQ4Y1NzTHhxUmN1UWE0SVBtM2FJc01Ba1AzVklxOVB0blNVYVhhNWgtc1l3TlBMUzBhT1dXazR5dmYtSXNtVFExcVpJYmE1WHVCQXNaR0hDMzZ5OGJubEtwTkJiWG9TbGFxak0yR2ZVaGY4cVgwSkgzQXc?oc=5",
+      "Status: death toll rises to 20; Russia denies involvement."
+    ].join("\n")
+  },
+  {
+    hash: "9f83110",
+    date: "2026-12-22",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(iran): car bomb kills chemical industry CEO in Safadasht",
+    body: [
+      "Deployment: a car bomb struck near Safadasht, around 30 miles west of Tehran, on December 20, 2026.",
+      "Target: Reza Shahrabi Farahani, a chemistry researcher and CEO of Peyman Pajhoh Sina Chemical Industries.",
+      "Impact: Farahani and his driver were killed.",
+      "Vector: Iranian media reported that the bomb exploded inside or near a parked Nissan pickup truck along Farahani's travel route.",
+      "Profile: the company presented itself as a manufacturer of thionyl chloride, a chemical with dual civilian and military uses.",
+      "Attribution: Iran repeatedly accused Israel; no Israeli officials publicly denied involvement.",
+      "Signals: foreign reports, indirect confirmations from Western intelligence officials, and unusual public silence followed the incident.",
+      "Ref: https://www.jpost.com/middle-east/iran-news/article-919011",
+      "Status: responsibility remains unconfirmed; Israeli involvement has not been publicly denied."
+    ].join("\n")
+  },
+  {
+    hash: "047f484",
+    date: "2026-12-22",
+    author: "iran.irgc",
+    authorEmail: "iran.irgc@irgc.example",
+    subject: "feat(missile): IRGC strikes Patriot system in Kuwait",
+    body: [
+      "IRGC struck a Patriot system in Kuwait, presented as a response to a failed US aggression against south Iran.",
+      "- Target: Patriot air defence system in Kuwait",
+      "- Stated rationale: response to what Tehran calls a failed US aggression on south Iran",
+      "- Chokepoint load: tankers in the Strait of Hormuz continue to come under Iranian fire",
+      "- Roadmap: Tehran renews its vow that the US naval blockade will soon be broken",
+      "- Rollback: not offered",
+      "",
+      "Ref: https://thecradle.co/articles-id-41717",
+      "Status: blockade unresolved; tanker traffic remains exposed."
+    ].join("\n")
   }
 ];
 
