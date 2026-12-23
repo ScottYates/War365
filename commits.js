@@ -3462,6 +3462,59 @@ window.WAR365_COMMITS = [
       "Ref: https://thecradle.co/articles-id-41717",
       "Status: blockade unresolved; tanker traffic remains exposed."
     ].join("\n")
+  },
+  {
+    hash: "f9433bc",
+    date: "2026-12-22",
+    author: "zelenskyy.o",
+    authorEmail: "zelenskyy.o@war365.example",
+    subject: "feat(missile): Ukraine claims first successful ballistic strike on Russian target",
+    body: [
+      "Zelenskyy claims Ukraine has completed its first successful strike on a Russian target using a Ukrainian ballistic missile.",
+      "- Platform: Ukrainian ballistic missile",
+      "- Target class: Russian target",
+      "- Result: successful strike claimed",
+      "- Validation: claim reported by AP News",
+      "Ref: https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+      "Status: first successful strike remains a claim by Zelenskyy."
+    ].join("\n")
+  },
+  {
+    hash: "4a4b93a",
+    date: "2026-12-23",
+    author: "mod.ru",
+    authorEmail: "mod@mod.ru.example",
+    subject: "feat(missile): Ukrainian missile intercepted over Lake Ladoga",
+    body: [
+      "Russian officials report that air defenses intercepted a Ukrainian missile over Lake Ladoga near the Finnish border on December 23.",
+      "- Region: Leningrad Region, Russia",
+      "- Response time: approximately 10 minutes",
+      "- Missile type: not identified by regional officials",
+      "- Debris: reportedly fell into the lake",
+      "- Damage: no damage reported on land",
+      "- Significance: described as the first such interception in the Leningrad region since Russia's full-scale invasion of Ukraine",
+      "- Context: the region has faced intensified Ukrainian long-range drone attacks against military and energy infrastructure",
+      "Ref: https://www.kyivpost.com/post/93762",
+      "Status: interception confirmed by Russian officials; missile type remains undisclosed."
+    ].join("\n")
+  },
+  {
+    hash: "82d54d6",
+    date: "2026-12-23",
+    author: "mod.in",
+    authorEmail: "mod.in@mod.example",
+    subject: "feat(airstrike): Russian strikes kill at least 10 in Ukraine",
+    body: [
+      "Russian air attacks hit Kyiv, Zaporizhzhia and Dnipro ahead of the first of three 48-hour ceasefires.",
+      "- Fatalities: at least 10, with two dozen injured, according to Ukrainian authorities",
+      "- Zaporizhzhia: at least seven killed after a drone struck an apartment building",
+      "- Kyiv: two killed and 18 injured, with at least a dozen ballistic missiles hitting the city",
+      "- Infrastructure load: 360,000 families left without power after the strikes",
+      "- Evacuation mode: thousands sheltered underground as emergency power cuts darkened the capital",
+      "- Damage: residential buildings, a school and infrastructure sites hit in Kyiv",
+      "Ref: https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+      "Status: casualty figures remain provisional; ceasefire deployment pending."
+    ].join("\n")
   }
 ];
 
