@@ -3515,6 +3515,60 @@ window.WAR365_COMMITS = [
       "Ref: https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
       "Status: casualty figures remain provisional; ceasefire deployment pending."
     ].join("\n")
+  },
+  {
+    hash: "c68a82b",
+    date: "2026-12-24",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(sahel): armed groups attack eight villages in Nigeria's Plateau State",
+    body: [
+      "Armed groups carried out attacks on eight villages in Barkin Ladi, Plateau State, from December 3 to 5.",
+      "- Targets: Rakok, Kafi-Abu, Exland, Gindin Akwati, Nghar, Yelwa, Bet and Zat",
+      "- Reported fatalities: at least 80, according to the Barkin Ladi local council president",
+      "- Displacement: hundreds fled their homes; one local organisation reported more than 3,000 displaced",
+      "- Damage: thousands of homes reportedly burned",
+      "- Delivery platform: motorcycles, with attackers reportedly carrying machetes and guns",
+      "- Security response: government forces in one village were reportedly outnumbered as five villages were attacked simultaneously",
+      "- Context: growing community polarisation, particularly among farmers and herders",
+      "Ref: https://www.france24.com/en/tv-shows/the-observers/20261224-violence-nigeria-plateau-state-refugees-traumatised",
+      "Status: attacker identity and origin remain unknown; the missing count is difficult to estimate."
+    ].join("\n")
+  },
+  {
+    hash: "b0e8eed",
+    date: "2026-12-24",
+    author: "yemeni.army",
+    authorEmail: "yemeni.army@yemen.example",
+    subject: "feat(airstrike): Yemeni army strikes Shadqam gas facility in eastern Saudi Arabia",
+    body: [
+      "- Target: Shadqam gas facility in eastern Saudi Arabia",
+      "- Detection: satellite imagery shows heat signatures at the site",
+      "- Footage: social media video shows smoke rising from the facility",
+      "- Damage assessment: not provided in the available report",
+      "",
+      "Ref: https://thecradle.co/articles-id/41757",
+      "Status: strike detected; extent of damage undisclosed."
+    ].join("\n")
+  },
+  {
+    hash: "855d67e",
+    date: "2026-12-24",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(hospital): al-Rantisi generators shut down and oxygen production halts",
+    body: [
+      "Al-Rantisi Medical Centre lost its second main generator, taking the Gaza Strip's only functioning children's hospital offline on key life-support systems.",
+      "",
+      "- Generator status: first main unit stopped days earlier; second unit has completely shut down",
+      "- Oxygen production: on-site plant halted",
+      "- Missing inputs: oils and filters needed for routine maintenance",
+      "- Workaround: heating disconnected and several vital-sign monitors switched off in neonatal and paediatric intensive care units",
+      "- Patient load: infants, newborns and critically ill children",
+      "- Supply constraint: Israel's siege is blocking entry of maintenance supplies",
+      "Ref: https://www.middleeasteye.net/news/gaza-sole-functioning-pediatric-hospital-leaves-children-imminent-risk",
+      "Status: hospital oxygen and monitoring capacity degraded; no rollback available."
+    ].join("\n")
   }
 ];
 
