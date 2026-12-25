@@ -3569,6 +3569,60 @@ window.WAR365_COMMITS = [
       "Ref: https://www.middleeasteye.net/news/gaza-sole-functioning-pediatric-hospital-leaves-children-imminent-risk",
       "Status: hospital oxygen and monitoring capacity degraded; no rollback available."
     ].join("\n")
+  },
+  {
+    hash: "cd9bd7a",
+    date: "2026-12-24",
+    author: "ops@war365.example",
+    authorEmail: "ops@war365.example",
+    subject: "feat(terrorism): suicide bombing at funeral in Bara, Khyber Pakhtunkhwa",
+    body: [
+      "A suicide bombing during a Thursday funeral in the Bara area of Khyber Pakhtunkhwa killed at least 19 people and wounded more than 50, officials say.",
+      "",
+      "- Event: explosion as the funeral prayer finished, according to a witness quoted by AFP",
+      "- Context: the funeral was being held for two people shot the previous day",
+      "- Search operation: launched at the scene, with a bomb disposal squad working to determine the explosive material",
+      "- Health load: an emergency was declared at local health facilities, per a regional adviser quoted by local media",
+      "- Attribution: local police blamed Fitna al Khawarij, a term authorities use for the Pakistani Taliban, which has denied involvement",
+      "- Attribution status: no group has claimed responsibility; local media report the death toll may rise further",
+      "- Response: President Asif Ali Zardari condemned the attack; Prime Minister Shehbaz Sharif directed authorities to ensure medical treatment for the injured and ordered a detailed probe",
+      "- Border context: Khyber Pakhtunkhwa sits near the border with Afghanistan, which Pakistan accuses of harbouring militant groups operating from its territory",
+      "",
+      "Ref: https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "Status: casualty figures provisional; no rollback scheduled."
+    ].join("\n")
+  },
+  {
+    hash: "e39947d",
+    date: "2026-12-25",
+    author: "russia.kremlin",
+    authorEmail: "ops@russia.example",
+    subject: "feat(airstrike): Russian drone hits Kherson residential block during Christmas ceasefire",
+    body: [
+      "A Russian drone struck a multi-storey residential building in Kherson on Christmas Eve, violating the mutually agreed 48-hour ceasefire.",
+      "",
+      "- Impact: fire in two flats on the ninth floor",
+      "- Casualties: two people injured",
+      "- Frontline status: mostly calm, according to Volodymyr Zelensky",
+      "- Ceasefire compliance: minor violations reported on both sides",
+      "- Assessment: Vladimir Putin said the violations had no significant consequence",
+      "Ref: https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-christmas-truce-strikes-violation-trump-putin-zelensky-b3108333.html",
+      "Status: residential block damaged; frontline reports continue."
+    ].join("\n")
+  },
+  {
+    hash: "d2cd14d",
+    date: "2026-12-25",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(conflict): downed object likely Russian cruise missile",
+    body: [
+      "Finnish president says a downed object was likely a Russian cruise missile.",
+      "Assessment: Finnish president",
+      "Status: object classification reported as likely, not confirmed.",
+      "Ref: https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
+      "Status: preliminary assessment only."
+    ].join("\n")
   }
 ];
 
