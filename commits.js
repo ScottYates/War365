@@ -3623,6 +3623,42 @@ window.WAR365_COMMITS = [
       "Ref: https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5",
       "Status: preliminary assessment only."
     ].join("\n")
+  },
+  {
+    hash: "0d7a6a2",
+    date: "2026-12-26",
+    author: "moskva.bot",
+    authorEmail: "moskva.bot@moskva.example",
+    subject: "feat(airstrike): Russian strikes resume after Christmas truce expires",
+    body: [
+      "The two-day Christmas truce expired at 23:00 Friday, with ballistic missiles striking Kyiv within minutes.",
+      "- Kyiv impact: one person killed and 13 others injured",
+      "- Infrastructure damage: water supply disrupted across large parts of Kyiv; restoration work underway",
+      "- Overnight strikes: recorded in Vinnytsia, Zaporizhzhia and the Black Sea port of Odessa",
+      "- Zaporizhzhia impact: five people injured after a strike hit a nine-storey apartment block",
+      "- Odessa impact: a cargo vessel was hit",
+      "- Air defence: Russia's defence ministry said it intercepted 87 Ukrainian drones",
+      "Ref: https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "Status: ceasefire rollback completed; further 48-hour truces are scheduled over New Year and from 5-7 January."
+    ].join("\n")
+  },
+  {
+    hash: "1f9fe73",
+    date: "2026-12-26",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(sahel): Boko Haram attacks Chadian forces near Niger border",
+    body: [
+      "Boko Haram launched cross-border attacks on Chadian forces in the Lake Chad region, killing 56 soldiers according to the army.",
+      "",
+      "- Chadian losses: 56 soldiers killed; 145 people wounded, including three seriously",
+      "- Insurgent losses: more than 200 Boko Haram members killed, including four senior leaders",
+      "- Additional casualties: 79 Boko Haram members injured",
+      "- Engagement duration: five hours",
+      "- Response: France, the African Union Commission and the Chadian military condemned or addressed the attack",
+      "Ref: https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "Status: regional security response requested; no rollback scheduled."
+    ].join("\n")
   }
 ];
 
