@@ -3659,6 +3659,55 @@ window.WAR365_COMMITS = [
       "Ref: https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "Status: regional security response requested; no rollback scheduled."
     ].join("\n")
+  },
+  {
+    hash: "3989535",
+    date: "2026-12-27",
+    author: "idf.il",
+    authorEmail: "ops@idf.il.example",
+    subject: "feat(airstrike): Hezbollah military commander Bilal Abu Issa killed near Beirut",
+    body: [
+      "Hezbollah's top military commander, Bilal Abu Issa, was killed in an Israeli air strike south of Beirut.",
+      "- Target: Abu Issa, Hezbollah chief-of-staff and second in command to Secretary-General Naim Qassem",
+      "- Location: a hideout in the Mount Lebanon area",
+      "- Funeral procession: supporters joined the route through Beirut on Sunday",
+      "- Assessment: Israel's most significant attack on Hezbollah since Gadi Eisenkot became prime minister this month",
+      "- Ceasefire status: Lebanese President Joseph Aoun called the strike unacceptable",
+      "Ref: https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "Status: Hezbollah combat leadership upgrade required."
+    ].join("\n")
+  },
+  {
+    hash: "d2223dd",
+    date: "2026-12-27",
+    author: "idf.il",
+    authorEmail: "idf.il@war365.example",
+    subject: "feat(airstrike): Israel resumes evacuation orders and targeted strikes in Lebanon",
+    body: [
+      "Israel launched airstrikes on eastern Lebanon's Bekaa Valley under Gadi Eisenkot despite a US-mediated ceasefire.",
+      "- Evacuation notice: first order in Lebanon since September",
+      "- Bekaa Valley: more than 17 airstrikes reportedly carried out on the Shaara Heights",
+      "- Nabi Chit: residents ordered to leave a building and neighbouring properties near alleged Hezbollah military facilities",
+      "- Drone strike: Lebanese media reported an Israeli drone struck the town before a further airstrike",
+      "- Targeted strike: senior Hezbollah commander Mohammad Ali Sharaf was killed in Doha al-Hoss, south of Beirut",
+      "- Casualties: Lebanon's health ministry confirmed three people killed, including a woman, while a child and his mother were wounded",
+      "Ref: https://www.newarab.com/news/israels-eisenkot-resumes-assassinations-and-strikes-lebanon",
+      "Status: targeted killings continue in Gaza and Lebanon; southern Lebanon presence remains under review."
+    ].join("\n")
+  },
+  {
+    hash: "cc9a40b",
+    date: "2026-12-27",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(drone): drone crash in southeastern Poland assessed as likely Russian",
+    body: [
+      "A drone crashed in southeastern Poland.",
+      "- Attribution: likely Russian, according to a Polish minister",
+      "- Classification: preliminary assessment",
+      "Ref: https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+      "Status: origin reported as likely, not confirmed."
+    ].join("\n")
   }
 ];
 
