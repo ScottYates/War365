@@ -3708,6 +3708,59 @@ window.WAR365_COMMITS = [
       "Ref: https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
       "Status: origin reported as likely, not confirmed."
     ].join("\n")
+  },
+  {
+    hash: "24986bb",
+    date: "2026-12-28",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(bangladesh): former leader attempts return from exile",
+    body: [
+      "Sheikh Hasina arrived at a border town in India on Monday, her party said.",
+      "- Previous status: fled to India in 2024 following a student-led revolution",
+      "- Return attempt: initiated from exile",
+      "- Outstanding risk: death penalty in Bangladesh",
+      "Ref: https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+      "Status: restoration request submitted; approval pending."
+    ].join("\n")
+  },
+  {
+    hash: "4b3e2b5",
+    date: "2026-12-28",
+    author: "mod.us",
+    authorEmail: "ops@mod.example",
+    subject: "feat(diplomacy): Kremlin condemns US precision strikes on Cuba",
+    body: [
+      "The US launched precision strikes on Cuba, drawing a formal response from the Kremlin.",
+      "",
+      "- Target package: military facility and naval shipyard at the Port of Havana",
+      "- Stated objective: destroy drones described as posing a threat",
+      "- Kremlin assessment: unprovoked act of aggression",
+      "- Foreign ministry assessment: irresponsible action that breaks international law",
+      "- Regional impact: strike described as undermining stability and security in Latin America",
+      "- Diplomatic status: US-Russia relations could be affected",
+      "Ref: https://www.independent.co.uk/news/world/europe/donald-trump-cuba-russia-putin-b3109081.html",
+      "Status: escalation deployed; diplomatic relations under review."
+    ].join("\n")
+  },
+  {
+    hash: "62bd83f",
+    date: "2026-12-28",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(hospitals): Gaza health system nears comprehensive collapse",
+    body: [
+      "The Palestinian health ministry warned of a comprehensive collapse in remaining Gaza health services as the electricity crisis worsened.",
+      "- Generator failures: three main generators broke down across three hospitals in recent days",
+      "- al-Aqsa Martyrs Hospital: shortages of fuel and maintenance parts forced deployment of a 400kW replacement generator",
+      "- Nasser Medical Complex: one of three main generators failed in Khan Younis",
+      "- al-Rantisi Medical Centre: two generators malfunctioned last week, reducing capacity until engine oil and lubricants arrived the next day",
+      "- Repair status: the temporary fix was described as insufficient, with further breakdowns considered likely",
+      "- Services at risk: intensive care, neonatal units, dialysis, surgery, laboratories and medical storage",
+      "- Requested inputs: industrial oils, filters, spare parts, maintenance supplies, secure energy supplies and reliable alternative generators",
+      "Ref: https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails",
+      "Status: critical health infrastructure remains on emergency power."
+    ].join("\n")
   }
 ];
 
