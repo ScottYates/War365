@@ -3761,6 +3761,63 @@ window.WAR365_COMMITS = [
       "Ref: https://www.middleeasteye.net/news/health-authorities-warn-comprehensive-collapse-gazas-hospitals-third-generator-fails",
       "Status: critical health infrastructure remains on emergency power."
     ].join("\n")
+  },
+  {
+    hash: "fbfd2b8",
+    date: "2026-12-28",
+    author: "vladimir.p",
+    authorEmail: "vladimir.p@vladimir-p.example",
+    subject: "feat(airspace): Kh-101 cruise missile enters Finnish airspace",
+    body: [
+      "Russia acknowledged responsibility for a cruise missile that entered Finnish airspace on 23 December.",
+      "- Classification: Kh-101 air-launched cruise missile",
+      "- Warhead: 400kg high-explosive; no special warhead reported",
+      "- Range: 2,800km",
+      "- Interception: shot down over open countryside in Havukkamki by F/A-18 Hornet fighters",
+      "- Attribution: technical malfunction, according to Putin",
+      "- Additional violation: Russian military plane crossed Finnish airspace over the Gulf of Finland for three minutes",
+      "- Diplomatic response: Putin called President Alexander Stubb, who requested a full account and Russian cooperation",
+      "Ref: https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+      "Status: investigation announced; recurrence prevention promised."
+    ].join("\n")
+  },
+  {
+    hash: "7b17cf9",
+    date: "2026-12-29",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(diplomacy): Russia and China request emergency Cuba session",
+    body: [
+      "Russia and China requested an emergency UN Security Council session over Monday's US strikes on Cuba.",
+      "The session is scheduled for Tuesday.",
+      "- Requesting parties: Russia and China",
+      "- Subject: US military action against Cuba",
+      "- Chinese assessment: violation of international law",
+      "- Russian assessment: illegal use of force against a sovereign UN member state",
+      "Russia offered to help find a peaceful solution, while China urged the US to halt military operations and coercion.",
+      "Ref: https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+      "Status: emergency review scheduled; no further action announced."
+    ].join("\n")
+  },
+  {
+    hash: "a7e6fab",
+    date: "2026-12-29",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(diplomacy): china and uk urge de-escalation after havana strikes",
+    body: [
+      "International stakeholders requested de-escalation following US strikes on Havana.",
+      "",
+      "- China: called for the US to stop military operations and avoid an even more dangerous path",
+      "- United Kingdom: said it could not support the military action",
+      "- UK foreign secretary Ed Miliband: said the problems of Cuba are not going to be solved militarily",
+      "- Recommended resolution: de-escalation, diplomacy and dialogue",
+      "- Kremlin: said Donald Trump did not inform Vladimir Putin about plans to attack Cuba in advance",
+      "- Russia: said the dispute should be resolved through dialogue",
+      "- Trump: warned that more bombing raids on Cuba are possible",
+      "Ref: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
+      "Status: diplomatic response deployed; further strikes remain under review."
+    ].join("\n")
   }
 ];
 
