@@ -3818,6 +3818,63 @@ window.WAR365_COMMITS = [
       "Ref: https://www.independent.co.uk/news/world/americas/us-cuba-trump-strikes-attack-havana-live-updates-b3109379.html",
       "Status: diplomatic response deployed; further strikes remain under review."
     ].join("\n")
+  },
+  {
+    hash: "cdc8ef5",
+    date: "2026-12-30",
+    author: "zelenskyy.o",
+    authorEmail: "ops@war365.example",
+    subject: "feat(strikes): Ukraine hits Khanskaya airfield and Crimea logistics",
+    body: [
+      "Ukrainian long-range drone and missile units struck military and logistics targets across Russia and occupied Crimea.",
+      "- Primary target: Khanskaya military airfield in Russia's southwestern Adygey region",
+      "- Airfield damage was reported; possible aircraft damage remains unconfirmed",
+      "- Sevastopol military port facilities and targets near Cape Fiolent were struck",
+      "- Drones damaged a school and energy facility in Lgov, Kursk region",
+      "- Belgorod region reported three injuries and 18 damaged vehicles",
+      "- The R-280 Crimea supply route was targeted, with freight traffic reportedly disrupted",
+      "- Occupation authorities reported 17 attacks on Enerhodar's power grid",
+      "Ref: https://www.kyivpost.com/post/94231",
+      "Status: strike package completed ahead of the scheduled 48-hour ceasefire."
+    ].join("\n")
+  },
+  {
+    hash: "442bfd0",
+    date: "2026-12-30",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(chips): Nvidia investigates alleged cartel access to AI chips",
+    body: [
+      "Nvidia is investigating allegations that the Kinahan cartel infiltrated its Middle East supply chain through a senior employee.",
+      "- Cartel profile: Irish crime organization with ties to Iran and Hezbollah",
+      "- Alleged incentive: $100,000 cash payment through a middleman",
+      "- Other alleged benefits: untraceable cash, cryptocurrency, chauffeur-driven cars and an all-expenses-paid vacation",
+      "- Compliance workflow: informant first approached Nvidia in August; WhatsApp messages were provided to its compliance unit",
+      "- Internal inquiry: Nvidia hired former acting US attorney Joon Kim to lead an investigation",
+      "- Drone context: Nvidia components were reportedly found in Iranian drones used against US troops, but no link between the two affairs has been established",
+      "Ref: https://www.jpost.com/international/article-919801",
+      "Status: investigation active; chip acquisition and intended use remain unknown."
+    ].join("\n")
+  },
+  {
+    hash: "dcf230e",
+    date: "2026-12-30",
+    author: "aforce.lt",
+    authorEmail: "aforce.lt@aforce.example",
+    subject: "feat(drone): AForce tests mobile launch for Nocturn NO-02",
+    body: [
+      "AForce demonstrated its domestically produced Nocturn NO-02 Shahed-type one-way attack drone during a mobile launch test.",
+      "- Launch platform: SUV accelerating along a runway before releasing the UAV",
+      "- Test timing: AForce says the launch occurred in September",
+      "- Validation: Lithuanian Armed Forces members observed successful flight tests in October",
+      "- Claimed range: up to 1,500 km",
+      "- Claimed payload: 50 kg",
+      "- Platform: 3.5 m long, 2.5 m wingspan, maximum 200 kg takeoff weight",
+      "- Navigation: GPS and inertial navigation with an anti-jamming GNSS antenna",
+      "- Next release: full-scale rocket-assisted takeoff tests planned for January after reduced-scale trials",
+      "Ref: https://www.kyivpost.com/post/94230",
+      "Status: range, payload, and production readiness remain unvalidated; no orders announced."
+    ].join("\n")
   }
 ];
 
