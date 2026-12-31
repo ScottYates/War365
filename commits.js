@@ -3875,6 +3875,55 @@ window.WAR365_COMMITS = [
       "Ref: https://www.kyivpost.com/post/94230",
       "Status: range, payload, and production readiness remain unvalidated; no orders announced."
     ].join("\n")
+  },
+  {
+    hash: "c576529",
+    date: "2026-12-31",
+    author: "junta.mm",
+    authorEmail: "junta.mm@war365.example",
+    subject: "feat(expulsion): Niger deploys Mahamid mass eviction deadline",
+    body: [
+      "The ruling junta issued a 31 December deadline for Mahamid Arab nomads to leave Niger.",
+      "- Trigger: allegations that some members support armed groups in the Lake Chad basin; the community denied the allegations",
+      "- 27,000+ displaced Mahamids entered Yobe state in north-eastern Nigeria on foot and by camel",
+      "- 10,000 fled to Chad",
+      "- Toumba stripped members of the community of civil status papers and withdrew social services",
+      "- Rights groups warned the expulsion could leave thousands stateless",
+      "- Nigeria closed selected border crossings and began profiling the expelled migrants",
+      "Ref: https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "Status: deadline reached; mass relocation remains under review."
+    ].join("\n")
+  },
+  {
+    hash: "07c3372",
+    date: "2026-12-31",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(ceasefire): new year ceasefire takes effect",
+    body: [
+      "The planned New Year ceasefire between Russia and Ukraine is now live.",
+      "- Deployment: ceasefire took effect on schedule",
+      "- Precondition: the two sides exchanged prisoners of war",
+      "- Exchange frequency: second POW swap in two days",
+      "- Rollback: none reported",
+      "Ref: https://news.sky.com/story/new-year-ceasefire-between-russia-and-ukraine-takes-effect-after-two-sides-exchange-prisoners-of-war-13628815",
+      "Status: ceasefire active."
+    ].join("\n")
+  },
+  {
+    hash: "230db99",
+    date: "2026-12-31",
+    author: "ci-bot",
+    authorEmail: "ci-bot@war365.example",
+    subject: "feat(diplomacy): New Year truce breached as 700 POWs are exchanged",
+    body: [
+      "Russia accused Ukraine of violating the New Year truce.",
+      "700 prisoners of war were exchanged.",
+      "Diplomatic channel: ceasefire compliance review opened.",
+      "Release status: exchange completed; truce violation remains contested.",
+      "Ref: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
+      "Status: POW exchange completed; truce compliance unresolved."
+    ].join("\n")
   }
 ];
 
