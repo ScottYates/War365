@@ -21,7 +21,7 @@ index.html    # page structure
 styles.css    # Microsoft-365 marketing aesthetic
 commits.js    # fake release-history data (the release log)
 app.js        # render + filter the log
-main.go       # dev server (stdlib only, serves this directory)
+main.go       # server (stdlib only, serves the four site files and nothing else)
 scripts/      # Linux helpers: build, start, stop, restart, update
 deploy/       # War365.service + War365.logrotate
 test/         # layout audit (Python + Playwright), not shipped with the site
@@ -78,7 +78,14 @@ dirty working tree.
 
 ## Deploy
 
-Drop the directory on any static host.
+Copy `index.html`, `styles.css`, `app.js` and `commits.js` to any static
+host. Do not point a generic file server at the whole checkout: it also
+holds `.git`, the tools and the scripts.
+
+The bundled server is safe to run from the checkout because it serves an
+allowlist, `siteFiles` in `main.go`. Anything not on it is a 404, including
+`/.git/config`. A new asset has to be added to that list before the page
+can load it, and `go test ./...` checks the list.
 
 For a long-running Linux box, `deploy/War365.service` is a systemd unit that
 assumes the repo lives at `/opt/War365`:

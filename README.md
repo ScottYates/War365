@@ -519,7 +519,10 @@ hides it. See `test/README.md` for what each check is there to catch.
 
 ## Deploy
 
-Drop the directory on any static host. That's it.
+Copy `index.html`, `styles.css`, `app.js` and `commits.js` to any static
+host. Do not serve the whole checkout with a generic file server: it also
+holds `.git`, the tools and the scripts. The bundled server only serves
+those four files, so it is safe to run from the checkout.
 
 ### Running it as a service on Linux
 

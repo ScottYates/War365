@@ -1,6 +1,7 @@
 // War365 dev server. Serves the static site from this directory on disk.
 //
 // Usage:
+//
 //	go run .                       # listen on http://localhost:8000
 //	go run . -addr=:8765           # custom port
 //	go run . -quiet                # no per-request access log
@@ -11,9 +12,10 @@
 // on a browser refresh with no rebuild. Must be run from the project root so
 // relative paths resolve.
 //
-// os.DirFS is used (rather than http.Dir) so the server is restricted to
-// the current directory and its subdirectories — requests with parent-dir
-// segments ("..") are refused by the stdlib, preventing path traversal.
+// Only the files named in siteFiles are served. The working directory is the
+// whole checkout, which also holds .git, the tools, the scripts and the pid
+// and log files, and none of that is the site. Everything not on the list is
+// a 404, so a new file is private until it is added there on purpose.
 //
 // Logs go to stdout. Under systemd both stdout and stderr reach the journal,
 // so `journalctl -u war365 -f` picks up everything.
@@ -55,7 +57,7 @@ func main() {
 	defer closeLog()
 	slog.SetDefault(logger)
 
-	var handler http.Handler = http.FileServer(http.FS(os.DirFS(".")))
+	handler := siteHandler(".")
 	if !*quiet {
 		handler = requestLogger(logger, handler)
 	}
@@ -100,6 +102,40 @@ func main() {
 		os.Exit(1)
 	}
 	logger.Info("war365 stopped")
+}
+
+// siteFiles is every file the server will hand out. "/" is index.html.
+// A page that needs a new asset gets it by adding the name here.
+var siteFiles = map[string]bool{
+	"index.html": true,
+	"styles.css": true,
+	"app.js":     true,
+	"commits.js": true,
+}
+
+// siteHandler serves the files in siteFiles from dir and nothing else.
+//
+// It is an allowlist rather than a list of things to hide, because a deny
+// list is only as good as the last file anyone remembered to add to it. The
+// match is on the exact request path, so there is no directory to list, no
+// subdirectory to walk into, and no ".." or encoded variant to get right.
+func siteHandler(dir string) http.Handler {
+	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		if r.Method != http.MethodGet && r.Method != http.MethodHead {
+			w.Header().Set("Allow", "GET, HEAD")
+			http.Error(w, "method not allowed", http.StatusMethodNotAllowed)
+			return
+		}
+		name := strings.TrimPrefix(r.URL.Path, "/")
+		if name == "" {
+			name = "index.html"
+		}
+		if !siteFiles[name] {
+			http.NotFound(w, r)
+			return
+		}
+		http.ServeFile(w, r, filepath.Join(dir, name))
+	})
 }
 
 func newLogger(format, level, path string) (*slog.Logger, func(), error) {
